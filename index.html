@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Destino Alerta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4080FF;
+            --primary-dark: #2A5ACC;
+            --bg: #F8FAFC;
+            --text: #1E293B;
+            --text-light: #64748B;
+            --card-bg: rgba(255, 255, 255, 0.9);
+            --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #60A5FA;
+                --bg: #0F172A;
+                --text: #F1F5F9;
+                --text-light: #94A3B8;
+                --card-bg: rgba(30, 41, 59, 0.7);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 40px 20px;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(220, 100%, 80%, 0.1) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, hsla(240, 100%, 80%, 0.1) 0px, transparent 50%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), #8B5CF6);
+            border-radius: 20px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            box-shadow: 0 10px 20px rgba(64, 128, 255, 0.3);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.025em;
+        }
+
+        .last-updated {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 30px 0 15px;
+            border-bottom: 2px solid rgba(64, 128, 255, 0.1);
+            padding-bottom: 8px;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 20px 0 10px;
+            color: var(--text);
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text);
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+
+        li {
+            padding-left: 28px;
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        code {
+            background: rgba(64, 128, 255, 0.1);
+            padding: 2px 6px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            padding: 8px 20px;
+            border-radius: 100px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        [lang="en"] {
+            display: none;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-placeholder">📍</div>
+            <h1 id="main-title">Destino Alerta</h1>
+            <p class="last-updated" id="last-updated">Actualizado: 23 de abril, 2026</p>
+        </header>
+
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="setLang('es')">Español</button>
+            <button class="lang-btn" onclick="setLang('en')">English</button>
+        </div>
+
+        <main class="card">
+            <!-- Contenido en Español -->
+            <div id="content-es" lang="es">
+                <h2>Política de Privacidad</h2>
+                <p>En Destino Alerta, nos comprometemos a proteger tu privacidad. Esta política explica cómo manejamos tu información cuando usas nuestra aplicación móvil.</p>
+
+                <h2>1. Recopilación de Información</h2>
+                <h3>Datos de Ubicación</h3>
+                <ul>
+                    <li><strong>Ubicación en primer plano:</strong> Se usa para mostrar tu posición en el mapa y permitirte seleccionar destinos.</li>
+                    <li><strong>Ubicación en segundo plano:</strong> Es esencial para la alarma de proximidad. Accedemos a tu ubicación mientras la app está en segundo plano o bloqueada para activar la alerta al llegar a tu zona de destino.</li>
+                </ul>
+                <p>Los datos se procesan localmente en tu dispositivo o mediante proveedores de mapas (MapLibre/OpenFreeMap) solo para generar el mapa y rutas.</p>
+
+                <h3>Datos Locales</h3>
+                <p>Tus destinos favoritos y el historial de viajes se almacenan exclusivamente en la base de datos de tu dispositivo.</p>
+
+                <h2>2. Uso de la Información</h2>
+                <p>Usamos tus datos de ubicación únicamente para:</p>
+                <ul>
+                    <li>Navegar y centrar el mapa.</li>
+                    <li>Calcular la distancia a tu destino.</li>
+                    <li>Activar alertas de llegada (notificaciones, sonido, vibración).</li>
+                </ul>
+
+                <h2>3. Compartición de Datos</h2>
+                <p><strong>No vendemos, comercializamos ni compartimos</strong> tus datos personales con terceros con fines publicitarios.</p>
+
+                <h2>4. Seguridad</h2>
+                <p>Tus datos permanecen en tu dispositivo. Utilizamos los mecanismos de seguridad de Android para proteger tus rutas y configuraciones guardadas de manera local.</p>
+
+                <h2>5. Permisos</h2>
+                <p>La app requiere los siguientes permisos para funcionar:</p>
+                <ul>
+                    <li><code>ACCESS_FINE_LOCATION</code>: Para encontrarte con precisión.</li>
+                    <li><code>ACCESS_BACKGROUND_LOCATION</code>: Para que la alarma funcione con la pantalla apagada.</li>
+                    <li><code>POST_NOTIFICATIONS</code>: Para avisarte cuando llegues.</li>
+                </ul>
+            </div>
+
+            <!-- Contenido en Inglés -->
+            <div id="content-en" lang="en">
+                <h2>Privacy Policy</h2>
+                <p>At Destino Alerta, we are committed to protecting your privacy. This policy explains how we handle your information when you use our mobile application.</p>
+
+                <h2>1. Information Collection</h2>
+                <h3>Location Data</h3>
+                <ul>
+                    <li><strong>Foreground Location:</strong> Used to display your position on the map and allow you to select destinations.</li>
+                    <li><strong>Background Location:</strong> Essential for the proximity alarm. We access your location while the app is in the background or locked to trigger the alert when you enter your target zone.</li>
+                </ul>
+                <p>Data is processed locally on your device or via map providers (MapLibre/OpenFreeMap) solely to generate tiles and routing.</p>
+
+                <h3>Local Data</h3>
+                <p>Your saved destinations (Favorites) and trip history are stored exclusively on your device's database.</p>
+
+                <h2>2. Use of Information</h2>
+                <p>We use your location data solely to:</p>
+                <ul>
+                    <li>Navigate and center the map.</li>
+                    <li>Calculate distance to your destination.</li>
+                    <li>Trigger arrival alerts (notifications, sound, vibration).</li>
+                </ul>
+
+                <h2>3. Data Sharing</h2>
+                <p>We **do not sell, trade, or share** your personal data with third parties for marketing purposes.</p>
+
+                <h2>4. Data Security</h2>
+                <p>Your data stays on your device. We use Android's secure storage mechanisms to protect your locally saved trips and settings.</p>
+
+                <h2>5. Permissions</h2>
+                <p>The app requires the following permissions to function:</p>
+                <ul>
+                    <li><code>ACCESS_FINE_LOCATION</code>: To find your position precisely.</li>
+                    <li><code>ACCESS_BACKGROUND_LOCATION</code>: To keep the alarm running when the screen is locked.</li>
+                    <li><code>POST_NOTIFICATIONS</code>: To alert you when you arrive.</li>
+                </ul>
+            </div>
+        </main>
+
+        <div class="footer">
+            &copy; 2026 Destino Alerta. Todos los derechos reservados.
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.querySelectorAll('[lang]').forEach(el => {
+                el.style.display = 'none';
+            });
+            document.querySelectorAll('[lang="' + lang + '"]').forEach(el => {
+                el.style.display = 'block';
+            });
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.innerText.toLowerCase().includes(lang === 'es' ? 'español' : 'english')) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
